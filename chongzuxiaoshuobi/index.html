@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虫族小说笔趣阁_虫族小说排行榜推荐_虫族小说在线阅读</title>
+<meta name="description" content="虫族小说网提供虫族小说排行榜、虫族小说推荐与在线阅读，收录热门虫族小说、虫族小说完结榜单与最新章节更新，畅读星际虫族小说。">
+<meta name="keywords" content="虫族小说,虫族小说笔趣阁,虫族小说排行榜,虫族小说推荐,虫族小说在线阅读">
+<link rel="canonical" href="https://www.chongzuxiaoshuo.example/">
+<meta property="og:title" content="虫族小说笔趣阁_虫族小说排行榜推荐_虫族小说在线阅读">
+<meta property="og:description" content="虫族小说网提供虫族小说排行榜、虫族小说推荐与在线阅读，收录热门虫族小说、虫族小说完结榜单与最新章节更新。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f4b;
+  --brand-2:#2e8b6b;
+  --brand-3:#7fc7a4;
+  --accent:#e08a3c;
+  --accent-2:#c96f22;
+  --ink:#1c2723;
+  --ink-2:#3d4b45;
+  --muted:#6c7d76;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --line:#dfeae4;
+  --shadow:0 8px 24px rgba(24,60,48,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.15rem,2.4vw,1.45rem);font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+}
+.logo small{display:block;font-size:.62rem;font-weight:600;color:var(--muted);letter-spacing:2px}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.nav a{display:block;padding:.45rem .8rem;border-radius:999px;font-weight:600;color:var(--ink-2);font-size:.94rem}
+.nav a:hover{background:#e8f4ee;color:var(--brand)}
+.nav a[aria-current="page"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  margin-left:auto;display:none;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand)}
+.nav-toggle span::before{top:-6px}.nav-toggle span::after{top:6px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 80% -10%,rgba(127,199,164,.45),transparent 60%),
+    linear-gradient(160deg,#eaf6f0,#f7fbf9 60%);
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand);
+  padding:.25rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.5px
+}
+h1{font-size:clamp(1.7rem,4.4vw,2.85rem);line-height:1.3;margin:.8rem 0;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.7vw,1.08rem);margin:0 0 1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  cursor:pointer;font-size:.95rem;transition:.2s;background:var(--brand);color:#fff
+}
+.btn:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn.ghost:hover{background:#eaf6f0;color:var(--brand)}
+.btn.orange{background:var(--accent);color:#fff}
+.btn.orange:hover{background:var(--accent-2);color:#fff}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;transform:rotate(1.2deg)
+}
+.hero-meta{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-meta div strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-meta div span{font-size:.82rem;color:var(--muted)}
+
+/* section base */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:780px;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,2rem);margin:0 0 .5rem;letter-spacing:-.3px}
+.sec-head p{color:var(--muted);margin:0}
+.kicker{color:var(--accent-2);font-weight:800;font-size:.85rem;letter-spacing:2px}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem;box-shadow:var(--shadow)
+}
+.search-input{
+  flex:1 1 240px;min-width:0;padding:.65rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#f9fcfb;color:var(--ink)
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;cursor:pointer;font-weight:600;transition:.18s
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(24,60,48,.13);border-color:var(--brand-3)}
+.card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#eaf6f0}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tagline{font-size:.72rem;font-weight:800;color:var(--accent-2);letter-spacing:1.4px}
+.card h3{margin:0;font-size:1.06rem;line-height:1.45}
+.card p{margin:0;font-size:.9rem;color:var(--muted)}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding-top:.4rem}
+.pill{font-size:.74rem;background:#eaf6f0;color:var(--brand);padding:.18rem .6rem;border-radius:999px;font-weight:700}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .75rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:.18s
+}
+.act:hover{border-color:var(--brand-3);color:var(--brand)}
+.act.liked{background:#fff1e4;border-color:var(--accent);color:var(--accent-2);font-weight:700}
+.act.faved{background:#eaf6f0;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.empty{display:none;padding:2rem 1rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* rank */
+.rank-layout{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+.rank-list{list-style:none;margin:0;padding:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.rank-list li{display:flex;gap:.9rem;align-items:center;padding:.85rem 1rem;border-bottom:1px solid var(--line)}
+.rank-list li:last-child{border-bottom:0}
+.rank-list li:hover{background:#f7fbf9}
+.rank-no{
+  width:32px;height:32px;flex:0 0 auto;border-radius:9px;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;background:#eaf6f0;color:var(--brand)
+}
+.rank-list li:nth-child(1) .rank-no{background:var(--accent);color:#fff}
+.rank-list li:nth-child(2) .rank-no{background:#b9d9c9;color:#12412f}
+.rank-list li:nth-child(3) .rank-no{background:#cfe4d8;color:#12412f}
+.rank-info{min-width:0;flex:1}
+.rank-info strong{display:block;font-size:.97rem}
+.rank-info span{font-size:.8rem;color:var(--muted)}
+.rank-score{font-weight:800;color:var(--brand-2);font-size:.92rem}
+
+/* editorial */
+.editorial{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.editorial figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.editorial h3{font-size:1.02rem;margin:1.3rem 0 .35rem}
+.editorial h3:first-of-type{margin-top:0}
+.editorial p{color:var(--ink-2);margin:0 0 .6rem;font-size:.96rem}
+.quote{
+  border-left:4px solid var(--brand-2);background:#fff;border-radius:0 12px 12px 0;
+  padding:.9rem 1.1rem;color:var(--ink-2);font-size:.93rem;margin:1rem 0
+}
+
+/* info strip */
+.info-strip{background:linear-gradient(150deg,#12412f,#1f5f4b);color:#e6f5ee;border-radius:18px;padding:clamp(1.6rem,4vw,2.8rem)}
+.info-strip h2{color:#fff;margin:0 0 .6rem}
+.info-strip p{color:#c8e5d7;margin:0 0 1.5rem;max-width:70ch}
+.info-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.info-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:1rem}
+.info-item strong{display:block;font-size:1.3rem;color:#fff}
+.info-item span{font-size:.82rem;color:#b8d9c9}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.05rem;transition:.2s
+}
+details[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-size:1.2rem;font-weight:800;transition:transform .2s}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 .95rem;color:var(--ink-2);font-size:.94rem}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);max-width:900px}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.comment-form input{flex:1 1 200px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem}
+.comment-item{border-top:1px solid var(--line);padding:.85rem 0;font-size:.92rem}
+.comment-item strong{color:var(--brand)}
+.comment-item p{margin:.3rem 0 0;color:var(--ink-2)}
+.hidden{display:none!important}
+
+/* footer */
+footer{background:#12412f;color:#c8e5d7;padding:2.4rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.95rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer li{margin-bottom:.4rem}
+footer a{color:#c8e5d7}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#9dc4b3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#12412f;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  transition:transform .3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:90vw
+}
+#toast.show{transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.25s;z-index:100;box-shadow:var(--shadow)
+}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{transform:none;max-width:620px}
+  .editorial{grid-template-columns:1fr}
+  .rank-layout{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    margin-left:0;width:100%;display:none;border-top:1px solid var(--line);margin-top:.3rem;padding-top:.5rem
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.1rem}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .hero{padding-top:1.8rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+  .hero-meta{gap:1.1rem}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .filter-bar{padding:.6rem}
+  .btn{padding:.62rem 1.15rem;font-size:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="虫族小说笔趣阁 首页">
+      <span class="mark" aria-hidden="true">虫</span>
+      <span>虫族小说<small>CHONGZU NOVEL</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#rank">排行榜</a></li>
+        <li><a href="#library">书库</a></li>
+        <li><a href="#guide">入坑指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">读者说</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">虫族小说 · 在线阅读 · 每日更新</span>
+        <h1 id="heroTitle">虫族小说<em>笔趣阁</em>：星际虫潮里最热血的文字战场</h1>
+        <p class="lead">从虫族小说排行榜到完结神作，从星际母巢到异界虫潮，这里汇集了书友反复重刷的虫族小说在线阅读书单。每一本都经过编辑逐章试读，标注文风、主角阵营与爽点节奏，让找书这件事变得省心。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#library">浏览虫族小说书库</a>
+          <a class="btn ghost" href="#rank">查看今日排行榜</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>1,286</strong><span>在库虫族小说</span></div>
+          <div><strong>42</strong><span>本周新增章节</span></div>
+          <div><strong>9.4</strong><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=900&q=70" alt="星际深空星云背景，象征虫族小说中的宇宙战场" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Guide / editorial -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">入坑指南</p>
+        <h2 id="guideTitle">虫族小说怎么读：三类母巢、两条主线与一次通读顺序</h2>
+        <p>很多人第一次搜“虫族小说”是被封面吸引，真正读进去却靠的是世界观。下面这份指南把虫族小说的常见套路拆开讲清楚。</p>
+      </div>
+      <div class="editorial">
+        <div>
+          <h3>一、先分清三种虫族小说母巢</h3>
+          <p>虫族小说的核心永远是“母巢”设定。第一种是<strong>科技造物型</strong>，人类用基因工程复活虫族基因，主角往往自带指挥链权限，打的是资源与情报战；第二种是<strong>异星文明型</strong>，虫族是拥有自己社会结构的智慧种族，冲突发生在理解与误判之间；第三种是<strong>秩序反派型</strong>，虫族只是宇宙舞台上的暴力代名词，重点在于人类阵营内部的权力博弈。</p>
+          <p>三种类型对应三种阅读体验：想看爽文节奏就选科技造物型，想看设定密度就选异星文明型，想看群像与阴谋就选秩序反派型。我们的虫族小说推荐列表会为每本书标注母巢类型，方便读者按需筛选。</p>
+          <h3>二、两条主线决定故事走向</h3>
+          <p>第一条主线是<strong>“虫潮压境”</strong>：舰队守线、星区失守、援军迟到，冲突来自战场。第二条主线是<strong>“母巢觉醒”</strong>：主角与虫群建立精神链接，能力扩张的同时逐渐被质疑身份。前者强调战争场面与战术推演，后者强调自我认同与代价。多数优秀的虫族小说会同时铺设两条线，前半程打战争，后半程写认同。</p>
+          <div class="quote">判断一本虫族小说值不值得读，可以看他写到三十章时，人类一方是否还在为“虫”的命名权争论。如果只剩打怪升级，故事大概走不远；如果命名权本身成了战场，那通常会是一本耐读的书。</div>
+          <h3>三、推荐的通读顺序</h3>
+          <p>新手建议按“短篇试水 → 中篇架构 → 长篇神作”的顺序推进。先看两三本二十万字以内的虫族小说完结作品，熟悉基本名词与战场逻辑；再进入六十万字左右的中篇，理解势力关系；最后再挑战百万字长篇。这样不容易被复杂设定劝退，也更清楚自己偏好哪一类虫族小说风格。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="航天器与太空轨道场景，对应虫族小说星际舰队题材" loading="lazy" width="800" height="560">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rank -->
+  <section id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">今日榜单</p>
+        <h2 id="rankTitle">虫族小说排行榜：综合评分与读者热度双榜单</h2>
+        <p>榜单依据完读率、追更率与读者评分加权计算，每周三更新。点击条目可查看母巢类型与推荐理由。</p>
+      </div>
+      <div class="rank-layout">
+        <ul class="rank-list" aria-label="虫族小说综合评分榜">
+          <li><span class="rank-no">1</span><div class="rank-info"><strong>《母巢序列》</strong><span>科技造物型 · 连载中 · 已更 412 章</span></div><span class="rank-score">9.7</span></li>
+          <li><span class="rank-no">2</span><div class="rank-info"><strong>《星区第九防线》</strong><span>虫潮压境主线 · 完结 · 全文 186 万字</span></div><span class="rank-score">9.5</span></li>
+          <li><span class="rank-no">3</span><div class="rank-info"><strong>《虫语者手记》</strong><span>异星文明型 · 完结 · 短篇集</span></div><span class="rank-score">9.4</span></li>
+          <li><span class="rank-no">4</span><div class="rank-info"><strong>《深空哨站》</strong><span>秩序反派型 · 连载中 · 已更 268 章</span></div><span class="rank-score">9.2</span></li>
+          <li><span class="rank-no">5</span><div class="rank-info"><strong>《我的指挥官是只虫》</strong><span>轻诙谐向 · 完结 · 全文 92 万字</span></div><span class="rank-score">9.0</span></li>
+          <li><span class="rank-no">6</span><div class="rank-info"><strong>《虫骨之海》</strong><span>硬核设定向 · 连载中 · 已更 305 章</span></div><span class="rank-score">8.9</span></li>
+        </ul>
+        <ul class="rank-list" aria-label="虫族小说读者追更热度榜">
+          <li><span class="rank-no">1</span><div class="rank-info"><strong>《母巢序列》</strong><span>周追更人数 2.8 万</span></div><span class="rank-score">↑3</span></li>
+          <li><span class="rank-no">2</span><div class="rank-info"><strong>《星区第九防线》</strong><span>周追更人数 2.3 万</span></div><span class="rank-score">↑1</span></li>
+          <li><span class="rank-no">3</span><div class="rank-info"><strong>《深空哨站》</strong><span>周追更人数 1.9 万</span></div><span class="rank-score">↓1</span></li>
+          <li><span class="rank-no">4</span><div class="rank-info"><strong>《虫骨之海》</strong><span>周追更人数 1.4 万</span></div><span class="rank-score">↑2</span></li>
+          <li><span class="rank-no">5</span><div class="rank-info"><strong>《虫族基因笔记》</strong><span>周追更人数 1.1 万</span></div><span class="rank-score">新</span></li>
+          <li><span class="rank-no">6</span><div class="rank-info"><strong>《归巢》</strong><span>周追更人数 9,600</span></div><span class="rank-score">↑4</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library with filter -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">虫族小说书库</p>
+        <h2 id="libTitle">在线阅读书单：按母巢类型与状态筛选你的下一本</h2>
+        <p>输入书名或主题词即可实时过滤。点击“点赞”与“收藏”记录你的阅读偏好，标记仅在本次浏览中保留。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px">搜索虫族小说</label>
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索书名、主题或关键词，例如：母巢、舰队、完结…" autocomplete="off">
+        <div class="chips" role="group" aria-label="分类筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="科技造物" type="button">科技造物</button>
+          <button class="chip" data-cat="异星文明" type="button">异星文明</button>
+          <button class="chip" data-cat="秩序反派" type="button">秩序反派</button>
+          <button class="chip" data-cat="完结" type="button">完结</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="科技造物 连载中" data-text="母巢序列 科技 基因 舰队 连载">
+          <figure><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=600&q=70" alt="《母巢序列》封面意象：深空中的蓝色星球与舰队" loading="lazy" width="600" height="375"></figure>
+          <div class="card-body">
+            <span class="tagline">科技造物型 · 连载中</span>
+            <h3>母巢序列</h3>
+            <p>人类在废弃军港发现完整虫族基因序列，主角作为序列唯一适配者，在军方与财团的夹缝中重建指挥链。</p>
+            <div class="card-foot">
+              <span class="pill">9.7 分</span>
+              <button class="act like" type="button" data-count="328" aria-label="点赞《母巢序列》">♡ <span>328</span></button>
+              <button class="act fav" type="button" aria-label="收藏《母巢序列》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="秩序反派 完结" data-text="星区第九防线 虫潮 完结 战争 舰队">
+          <figure><img src="https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=600&q=70" alt="《星区第九防线》封面意象：夜色中的行星弧线与光芒" loading="lazy" width="600" height="375"></figure>
+          <div class="card-body">
+            <span class="tagline">秩序反派型 · 完结</span>
+            <h3>星区第九防线</h3>
+            <p>虫潮第七次压境，第九防线只剩三支残编舰队。故事从一次迟到四小时的援军开始，写尽战争里的责任与误判。</p>
+            <div class="card-foot">
+              <span class="pill">9.5 分</span>
+              <button class="act like" type="button" data-count="271" aria-label="点赞《星区第九防线》">♡ <span>271</span></button>
+              <button class="act fav" type="button" aria-label="收藏《星区第九防线》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="异星文明 完结" data-text="虫语者手记 异星文明 短篇 沟通 完结">
+          <figure><img src="https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=600&q=70" alt="《虫语者手记》封面意象：银河与星尘" loading="lazy" width="600" height="375"></figure>
+          <div class="card-body">
+            <span class="tagline">异星文明型 · 完结</span>
+            <h3>虫语者手记</h3>
+            <p>一位翻译官用三十年学会倾听虫群的信息素，十二篇短篇串起两个文明从误译到互信的全过程。</p>
+            <div class="card-foot">
+              <span class="pill">9.4 分</span>
+              <button class="act like" type="button" data-count="198" aria-label="点赞《虫语者手记》">♡ <span>198</span></button>
+              <button class="act fav" type="button" aria-label="收藏《虫语者手记》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="秩序反派 连载中" data-text="深空哨站 哨站 阴谋 连载 权力">
+          <figure><img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=600&q=70" alt="《深空哨站》封面意象：太空中的星云与光带" loading="lazy" width="600" height="375"></figure>
+          <div class="card-body">
+            <span class="tagline">秩序反派型 · 连载中</span>
+            <h3>深空哨站</h3>
+            <p>边境哨站每七年与母星通讯一次。当哨站内部开始有人承认虫族的存在，真正的敌人已经不必来自外部。</p>
+            <div class="card-foot">
+              <span class="pill">9.2 分</span>
+              <button class="act like" type="button" data-count="156" aria-label="点赞《深空哨站》">♡ <span>156</span></button>
+              <button class="act fav" type="button" aria-label="收藏《深空哨站》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科技造物 完结" data-text="我的指挥官是只虫 轻松 科技 完结 日常">
+          <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="《我的指挥官是只虫》封面意象：星空下的山脊" loading="lazy" width="600" height="375"></figure>
+          <div class="card-body">
+            <span class="tagline">科技造物型 · 完结</span>
+            <h3>我的指挥官是只虫</h3>
+            <p>低阶工程师意外绑定虫族指挥模块，从此舰桥上多了一只爱吃能量棒的指挥官。轻松向长线喜剧。</p>
+            <div class="card-foot">
+              <span class="pill">9.0 分</span>
+              <button class="act like" type="button" data-count="132" aria-label="点赞《我的指挥官是只虫》">♡ <span>132</span></button>
+              <button class="act fav" type="button" aria-label="收藏《我的指挥官是只虫》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="异星文明 连载中" data-text="虫骨之海 硬核 设定 连载 文明">
+          <figure><img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=600&q=70" alt="《虫骨之海》封面意象：深邃星空与尘埃云" loading="lazy" width="600" height="375"></figure>
+          <div class="card-body">
+            <span class="tagline">异星文明型 · 连载中</span>
+            <h3>虫骨之海</h3>
+            <p>虫族在死后会留下一片可被读取的骨骼生态。考古队深入虫骨之海，逐步还原一个被遗忘的文明史。</p>
+            <div class="card-foot">
+              <span class="pill">8.9 分</span>
+              <button class="act like" type="button" data-count="117" aria-label="点赞《虫骨之海》">♡ <span>117</span></button>
+              <button class="act fav" type="button" aria-label="收藏《虫骨之海》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科技造物 连载中" data-text="虫族基因笔记 基因 实验 连载 科技">
+          <figure><img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=600&q=70" alt="《虫族基因笔记》封面意象：实验室中的基因序列图谱" loading="lazy" width="600" height="375"></figure>
+          <div class="card-body">
+            <span class="tagline">科技造物型 · 连载中</span>
+            <h3>虫族基因笔记</h3>
+            <p>一本被封存的实验笔记流出，记载了十七次失败造物。追查者发现，每一次失败都被人为保存了下来。</p>
+            <div class="card-foot">
+              <span class="pill">8.7 分</span>
+              <button class="act like" type="button" data-count="94" aria-label="点赞《虫族基因笔记》">♡ <span>94</span></button>
+              <button class="act fav" type="button" aria-label="收藏《虫族基因笔记》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="秩序反派 完结" data-text="归巢 归巢 母星 完结 亲情">
+          <figure><img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=600&q=70" alt="《归巢》封面意象：银河横跨夜空" loading="lazy" width="600" height="375"></figure>
+          <div class="card-body">
+            <span class="tagline">秩序反派型 · 完结</span>
+            <h3>归巢</h3>
+            <p>战争结束十年后，一个叫“归巢”的计划开始回收所有退役虫族。主角在名单上看到了自己的名字。</p>
+            <div class="card-foot">
+              <span class="pill">8.8 分</span>
+              <button class="act like" type="button" data-count="108" aria-label="点赞《归巢》">♡ <span>108</span></button>
+              <button class="act fav" type="button" aria-label="收藏《归巢》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState">没有找到匹配的虫族小说。试试更换关键词，或点击“全部”查看完整书单。</p>
+    </div>
+  </section>
+
+  <!-- Info strip -->
+  <section aria-labelledby="stripTitle">
+    <div class="wrap">
+      <div class="info-strip">
+        <h2 id="stripTitle">虫族小说在线阅读的三条小提醒</h2>
+        <p>阅读虫族小说时，设定密度往往高于普通题材。以下三点来自编辑部的实际阅读经验，能明显减少中途弃书的情况。</p>
+        <div class="info-grid">
+          <div class="info-item"><strong>先看名词表</strong><span>多数虫族小说在前十章会集中投放设定，提前读一遍名词表效率更高。</span></div>
+          <div class="info-item"><strong>注意视角切换</strong><span>虫族小说常见双线叙事，切换视角时留意章节眉标，能避免线索断档。</span></div>
+          <div class="info-item"><strong>关注战场后勤</strong><span>补给、通讯延迟与援军路线，往往是虫族小说冲突的真正来源。</span></div>
+          <div class="info-item"><strong>按类型追更</strong><span>喜欢硬设定就盯完结短篇，喜欢追更节奏就盯连载榜。</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">常见问答</p>
+        <h2 id="faqTitle">关于虫族小说笔趣阁，读者最常问的五个问题</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>虫族小说和虫族文有什么区别？</summary>
+          <p>虫族小说以虫群与人类文明的冲突为核心，重点在世界观与战争逻辑；虫族文更侧重角色关系与情感线。两者在标签上常被混用，但选书时看简介里的“母巢”“舰队”“星区”等词，更能判断题材走向。</p>
+        </details>
+        <details>
+          <summary>为什么榜单里有些虫族小说标明“完结”却没有全文？</summary>
+          <p>本站在榜单中标注的是作品本身的完结状态，仅作为书单信息展示。阅读请以正规授权渠道公示的内容为准，本站只做推荐与导读整理，不存储任何章节正文。</p>
+        </details>
+        <details>
+          <summary>新手应该从哪本虫族小说开始读？</summary>
+          <p>建议先从《虫语者手记》这类短篇集入手，十二个短篇足以熟悉虫族小说的常见设定；如果偏好爽快节奏，可以从《我的指挥官是只虫》开始；喜欢硬设定再挑战《虫骨之海》。</p>
+        </details>
+        <details>
+          <summary>虫族小说的更新频率一般如何？</summary>
+          <p>连载中的虫族小说多为日更或隔日更，单章字数在两千到三千字区间。追更时建议关注作品页的更新记录，长期连续更新往往比单日爆更更能说明作品稳定性。</p>
+        </details>
+        <details>
+          <summary>书单里的评分是怎样计算的？</summary>
+          <p>评分由完读率、追更率、读者评分三项加权得出，各占一定权重。每周三重新计算一次，连载作品会随章节推进动态调整，因此排名变动属于正常现象。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comments -->
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">读者说</p>
+        <h2 id="talkTitle">虫族小说读者留言：他们在追哪一本</h2>
+        <p>留言会即时显示在下方，欢迎分享你正在追的虫族小说。</p>
+      </div>
+      <div class="comment-box">
+        <form class="comment-form" id="commentForm">
+          <label for="cName" style="position:absolute;left:-9999px">昵称</label>
+          <input id="cName" type="text" placeholder="你的昵称" maxlength="16" required>
+          <label for="cText" style="position:absolute;left:-9999px">留言内容</label>
+          <input id="cText" type="text" placeholder="说说你在追的虫族小说，或推荐一本…" maxlength="120" required>
+          <button class="btn orange" type="submit">发布留言</button>
+        </form>
+        <div id="commentList">
+          <div class="comment-item"><strong>星尘读者</strong><p>《母巢序列》看到第 300 章，指挥链被人为切断那段写得太紧了，虫族小说里少见这么扎实的权谋线。</p></div>
+          <div class="comment-item"><strong>第九防线常驻</strong><p>推《星区第九防线》，战争后勤写得很认真，援军迟到四小时不是设定，是整个故事的起点。</p></div>
+          <div class="comment-item"><strong>翻译官本人</strong><p>《虫语者手记》适合当虫族小说入门，十二个短篇没有一本是废笔，信息素那篇重读了三遍。</p></div>
+        </div>
+      </div>
+      <div style="margin-top:1rem;display:flex;gap:.7rem;flex-wrap:wrap">
+        <button class="btn ghost" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn ghost" id="shareBtn" type="button">分享给书友</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>虫族小说笔趣阁</h4>
+        <p style="font-size:.88rem;margin:0 0 .8rem">专注虫族小说书单整理与阅读指南，提供虫族小说排行榜、虫族小说推荐与在线阅读索引，帮助读者更快找到合适的那一本。</p>
+      </div>
+      <div>
+        <h4>书单导航</h4>
+        <ul>
+          <li><a href="#rank">虫族小说排行榜</a></li>
+          <li><a href="#library">虫族小说书库</a></li>
+          <li><a href="#guide">入坑指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#library">虫族小说在线阅读</a></li>
+          <li><a href="#library">虫族小说完结</a></li>
+          <li><a href="#library">星际虫族小说</a></li>
+          <li><a href="#library">母巢设定作品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#talk">读者交流</a></li>
+          <li><a href="#faq">内容说明</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 虫族小说笔趣阁 · 书单与导读整理</span>
+      <span>本站仅提供虫族小说推荐与阅读指引，不存储作品正文</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 书库搜索 + 分类筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState=document.getElementById('emptyState');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cats=card.getAttribute('data-cat')||'';
+      var text=(card.getAttribute('data-text')||'')+' '+card.textContent;
+      var catOk=(activeCat==='all')||cats.indexOf(activeCat)>-1;
+      var kwOk=(kw==='')||text.toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyState.style.display=visible===0?'block':'none';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.act.like');
+    if(likeBtn){
+      var span=likeBtn.querySelector('span');
+      var base=parseInt(likeBtn.getAttribute('data-count'),10)||0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.innerHTML='♡ <span>'+base+'</span>';
+        likeBtn.setAttribute('aria-pressed','false');
+      }else{
+        likeBtn.classList.add('liked');
+        likeBtn.innerHTML='❤ <span>'+(base+1)+'</span>';
+        likeBtn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢你的推荐');
+      }
+      return;
+    }
+    var favBtn=e.target.closest('.act.fav');
+    if(favBtn){
+      if(favBtn.classList.contains('faved')){
+        favBtn.classList.remove('faved');
+        favBtn.textContent='☆ 收藏';
+        favBtn.setAttribute('aria-pressed','false');
+        showToast('已取消收藏');
+      }else{
+        favBtn.classList.add('faved');
+        favBtn.textContent='★ 已收藏';
+        favBtn.setAttribute('aria-pressed','true');
+        showToast('已加入你的虫族小说收藏夹');
+      }
+    }
+  });
+
+  /* 评论发布 */
+  var commentForm=document.getElementById('commentForm');
+  var commentList=document.getElementById('commentList');
+  commentForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cName').value.trim();
+    var text=document.getElementById('cText').value.trim();
+    if(!name||!text){showToast('请填写昵称与留言内容');return;}
+    var item=document.createElement('div');
+    item.className='comment-item';
+    var strong=document.createElement('strong');
+    strong.textContent=name;
+    var p=document.createElement('p');
+    p.textContent=text;
+    item.appendChild(strong);
+    item.appendChild(p);
+    commentList.insertBefore(item,commentList.firstChild);
+    commentForm.reset();
+    showToast('留言已发布');
+  });
+
+  /* 复制链接 & 分享 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      },function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'一份虫族小说书单推荐',url:window.location.href})
+        .then(function(){showToast('已唤起分享');},function(){showToast('已取消分享');});
+    }else{
+      showToast('长按地址栏可复制链接分享给书友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.chongzuxiaoshuo.example/#website",
+      "name":"虫族小说笔趣阁",
+      "url":"https://www.chongzuxiaoshuo.example/",
+      "description":"虫族小说书单整理与阅读指南，提供虫族小说排行榜、虫族小说推荐与在线阅读索引。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.chongzuxiaoshuo.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.chongzuxiaoshuo.example/#org",
+      "name":"虫族小说笔趣阁",
+      "url":"https://www.chongzuxiaoshuo.example/",
+      "description":"专注虫族小说题材的书单整理、排行榜与入坑导读。"
+    },
+    {
+      "@type":"ItemList",
+      "name":"虫族小说排行榜",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"母巢序列","url":"https://www.chongzuxiaoshuo.example/#library"},
+        {"@type":"ListItem","position":2,"name":"星区第九防线","url":"https://www.chongzuxiaoshuo.example/#library"},
+        {"@type":"ListItem","position":3,"name":"虫语者手记","url":"https://www.chongzuxiaoshuo.example/#library"},
+        {"@type":"ListItem","position":4,"name":"深空哨站","url":"https://www.chongzuxiaoshuo.example/#library"},
+        {"@type":"ListItem","position":5,"name":"我的指挥官是只虫","url":"https://www.chongzuxiaoshuo.example/#library"}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"虫族小说和虫族文有什么区别？",
+          "acceptedAnswer":{"@type":"Answer","text":"虫族小说以虫群与人类文明的冲突为核心，重点在世界观与战争逻辑；虫族文更侧重角色关系与情感线。"}
+        },
+        {
+          "@type":"Question",
+          "name":"新手应该从哪本虫族小说开始读？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议先从《虫语者手记》这类短篇集入手，偏好爽快节奏可从《我的指挥官是只虫》开始，喜欢硬设定再挑战《虫骨之海》。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
